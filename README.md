@@ -3,10 +3,10 @@
 | Dato | Valor |
 |---|---|
 | Alumno(a) | Alexis _(completar nombre completo)_ |
-| Matrícula | _(completar)_ |
-| Grupo | _(completar)_ |
+| Matrícula | 236020066 |
+| Grupo | 7s2 |
 | Institución | TESOEM |
-| Repositorio | _(pegar URL pública)_ |
+
 
 Aplicación Android nativa que consulta la [PokéAPI](https://pokeapi.co/docs/v2), con **Material 3**, **Material You**, filtros combinables y caché sin conexión.
 
